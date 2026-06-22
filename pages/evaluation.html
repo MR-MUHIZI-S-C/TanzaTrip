@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluation — TanzaTrip</title>
+  <meta name="description" content="Usability evaluation findings, before/after comparison, and Nielsen's heuristics.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="evaluation">
+
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="../index.html" class="nav-logo"><span class="logo-icon">T</span><span>TanzaTrip</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="requirements.html" data-i18n="nav.requirements">Requirements</a></li>
+        <li><a href="design-process.html" data-i18n="nav.design">Design</a></li>
+        <li><a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a></li>
+        <li><a href="final-design.html" data-i18n="nav.designFinal">Final Design</a></li>
+        <li><a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="toggle-btn theme-toggle" id="darkToggle" type="button" aria-label="Switch to dark mode"><span class="toggle-icon">&#9790;</span></button>
+        <button class="toggle-btn lang-btn" id="langToggle" type="button" aria-label="Switch to Swahili">SW</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container fade-in">
+      <span class="section-label" data-i18n="nav.evaluation">Evaluation</span>
+      <h1>Usability Evaluation</h1>
+      <p>Heuristic evaluation and user testing findings with applied solutions and before/after comparison.</p>
+    </div>
+  </header>
+
+  <!-- Evaluation Methods -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-7.jpg')" aria-label="Evaluation methods">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Methods</span>
+        <h2>How We Evaluated</h2>
+        <p>Two complementary evaluation methods were used to systematically identify usability issues.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card glass-card fade-in-left">
+          <div class="card-icon">&#128221;</div>
+          <h3>Heuristic Evaluation</h3>
+          <p>Three evaluators independently inspected the medium-fidelity prototype using <strong>Nielsen's 10 usability heuristics</strong>. Each issue was rated for severity (0-4 scale). A total of <strong>18 issues</strong> were identified across all evaluators.</p>
+          <div style="margin-top:var(--space-md);display:flex;flex-wrap:wrap;">
+            <span class="tag">Visibility of status</span>
+            <span class="tag">Match real world</span>
+            <span class="tag">User control</span>
+            <span class="tag">Consistency</span>
+            <span class="tag">Error prevention</span>
+            <span class="tag">Recognition</span>
+            <span class="tag">Flexibility</span>
+            <span class="tag">Aesthetic design</span>
+            <span class="tag">Error recovery</span>
+            <span class="tag">Help</span>
+          </div>
+        </div>
+        <div class="card glass-card fade-in-right">
+          <div class="card-icon">&#128101;</div>
+          <h3>User Testing</h3>
+          <p><strong>5 participants</strong> (3 international tourists, 2 local Tanzanians) completed 4 tasks while being observed. Task success rate, time-on-task, and user satisfaction were recorded.</p>
+          <div style="margin-top:var(--space-md);">
+            <p><strong>Test Tasks:</strong></p>
+            <ul style="list-style:disc;padding-left:var(--space-lg);color:var(--text-secondary);font-size:0.9rem;font-family:var(--font-secondary);">
+              <li style="margin-bottom:var(--space-xs);">Find and view details about Serengeti National Park</li>
+              <li style="margin-bottom:var(--space-xs);">Compare Serengeti and Zanzibar side by side</li>
+              <li style="margin-bottom:var(--space-xs);">Complete a booking simulation flow</li>
+              <li style="margin-bottom:var(--space-xs);">Switch the interface language to Swahili</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problems & Solutions Table -->
+  <section class="section section-alt" aria-label="Usability problems and solutions">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Findings</span>
+        <h2>Usability Problems &amp; Solutions</h2>
+        <p>Key issues discovered during evaluation and how each was resolved in the final design.</p>
+      </div>
+
+      <table class="eval-table fade-in">
+        <thead>
+          <tr><th>#</th><th>Problem</th><th>Severity</th><th>Solution Applied</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td><strong>Confusing Navigation:</strong> Users couldn't locate the language toggle on mobile</td><td><span class="tag" style="background:rgba(244,67,54,0.15);color:#f44336;">High</span></td><td>Language toggle moved to the navbar controls, always visible regardless of screen size</td></tr>
+          <tr><td>2</td><td><strong>Unclear Buttons:</strong> CTA labels were too vague ("Click Here")</td><td><span class="tag" style="background:rgba(244,67,54,0.15);color:#f44336;">High</span></td><td>All buttons use action-oriented labels: "Explore Project", "View Details", "Simulate Booking"</td></tr>
+          <tr><td>3</td><td><strong>Too Many Steps:</strong> Booking flow required 5 screens</td><td><span class="tag" style="background:rgba(244,67,54,0.15);color:#f44336;">High</span></td><td>Consolidated to 3 steps with a progress indicator showing current position</td></tr>
+          <tr><td>4</td><td><strong>No Scroll Position:</strong> Users felt lost on long pages</td><td><span class="tag" style="background:rgba(255,152,0,0.15);color:#ff9800;">Medium</span></td><td>Added fixed scroll progress bar at the top of every page</td></tr>
+          <tr><td>5</td><td><strong>No Form Validation:</strong> Errors only appeared after submit</td><td><span class="tag" style="background:rgba(244,67,54,0.15);color:#f44336;">High</span></td><td>Real-time inline validation with clear error messages and visual indicators</td></tr>
+          <tr><td>6</td><td><strong>Theme Feedback:</strong> Users unsure if dark mode was applied</td><td><span class="tag" style="background:rgba(255,152,0,0.15);color:#ff9800;">Medium</span></td><td>Toggle button text changes between "Dark" and "Light". Smooth theme transitions.</td></tr>
+          <tr><td>7</td><td><strong>Small Tap Targets:</strong> Nav links hard to tap on mobile</td><td><span class="tag" style="background:rgba(244,67,54,0.15);color:#f44336;">High</span></td><td>Increased tap targets to minimum 44px. Added adequate spacing between links.</td></tr>
+          <tr><td>8</td><td><strong>No Hover Feedback:</strong> Cards felt static and unresponsive</td><td><span class="tag" style="background:rgba(76,175,80,0.15);color:#2E7D32;">Low</span></td><td>Added smooth hover effects — cards lift, scale, and show enhanced shadow</td></tr>
+          <tr><td>9</td><td><strong>Hard to Return to Top:</strong> Users had to scroll manually</td><td><span class="tag" style="background:rgba(255,152,0,0.15);color:#ff9800;">Medium</span></td><td>Added "Back to Top" button that appears after scrolling past 400px</td></tr>
+          <tr><td>10</td><td><strong>Inconsistent Card Heights:</strong> Grid looked messy</td><td><span class="tag" style="background:rgba(76,175,80,0.15);color:#2E7D32;">Low</span></td><td>Standardized card padding, used min-height, and ensured consistent content spacing</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Before vs After Comparison -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-8.jpg')" aria-label="Before and after comparison">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Improvements</span>
+        <h2>Before vs. After</h2>
+        <p>Visual comparison of key interface improvements based on evaluation feedback.</p>
+      </div>
+
+      <!-- Navigation Comparison -->
+      <div class="comparison-grid">
+        <div class="comparison-item glass-card fade-in-left">
+          <span class="comp-label before">Before</span>
+          <div class="comp-img">
+            <svg width="100%" height="100%" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="160" fill="var(--bg-secondary)" rx="4"/>
+              <rect x="10" y="10" width="280" height="25" rx="3" fill="#e0e0e0"/>
+              <text x="150" y="27" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">Nav (no language toggle)</text>
+              <rect x="10" y="45" width="280" height="105" rx="6" fill="#ffebee"/>
+              <text x="150" y="80" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#c62828">Confusing Navigation</text>
+              <text x="150" y="96" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">No language toggle visible</text>
+              <text x="150" y="110" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">Small tap targets</text>
+              <text x="150" y="124" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">No active page indicator</text>
+            </svg>
+          </div>
+          <h4>Navigation: Before</h4>
+          <p style="font-size:0.85rem;">Language toggle was hidden in a submenu. Nav links had small tap targets (&lt;40px). No active page indicator.</p>
+        </div>
+
+        <div class="comparison-item glass-card fade-in-right">
+          <span class="comp-label after">After</span>
+          <div class="comp-img">
+            <svg width="100%" height="100%" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="160" fill="var(--bg-secondary)" rx="4"/>
+              <rect x="10" y="10" width="280" height="25" rx="3" fill="#2E7D32"/>
+              <text x="20" y="27" font-family="sans-serif" font-size="7" fill="white" font-weight="bold">TANZATRIP</text>
+              <circle cx="260" cy="22" r="8" fill="#4CAF50"/>
+              <text x="260" y="25" text-anchor="middle" font-family="sans-serif" font-size="5" fill="white">SW</text>
+              <rect x="10" y="45" width="280" height="105" rx="6" fill="#e8f5e9"/>
+              <text x="150" y="75" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#2E7D32">Clear Navigation</text>
+              <text x="150" y="93" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#666">Language toggle always visible</text>
+              <text x="150" y="107" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#666">44px+ tap targets</text>
+              <text x="150" y="121" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#666">Active page underline indicator</text>
+            </svg>
+          </div>
+          <h4>Navigation: After</h4>
+          <p style="font-size:0.85rem;">Language toggle prominently placed in navbar. Large tap targets (44px+). Active page indicated by green underline.</p>
+        </div>
+      </div>
+
+      <!-- Booking Flow Comparison -->
+      <div class="comparison-grid" style="margin-top:var(--space-lg);">
+        <div class="comparison-item glass-card fade-in-left">
+          <span class="comp-label before">Before</span>
+          <div class="comp-img">
+            <svg width="100%" height="100%" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="160" fill="var(--bg-secondary)" rx="4"/>
+              <rect x="10" y="10" width="280" height="25" rx="3" fill="#e0e0e0"/>
+              <rect x="10" y="45" width="280" height="105" rx="6" fill="#fff3e0"/>
+              <rect x="20" y="55" width="260" height="16" rx="3" fill="#eee"/>
+              <rect x="20" y="78" width="260" height="16" rx="3" fill="#eee"/>
+              <rect x="20" y="101" width="260" height="16" rx="3" fill="#eee"/>
+              <rect x="20" y="124" width="260" height="16" rx="3" fill="#eee"/>
+              <text x="150" y="68" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">Step 1: Select (5 fields)</text>
+              <text x="150" y="91" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">Step 2: Details (4 fields)</text>
+              <text x="150" y="114" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">Step 3: Extras (3 fields)</text>
+              <text x="150" y="137" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">Step 4: Review</text>
+            </svg>
+          </div>
+          <h4>Booking Flow: Before</h4>
+          <p style="font-size:0.85rem;">4+ step booking flow with too many form fields per step. No progress indicator. Users felt overwhelmed and abandoned the flow.</p>
+        </div>
+
+        <div class="comparison-item glass-card fade-in-right">
+          <span class="comp-label after">After</span>
+          <div class="comp-img">
+            <svg width="100%" height="100%" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="160" fill="var(--bg-secondary)" rx="4"/>
+              <rect x="10" y="10" width="280" height="25" rx="3" fill="#2E7D32"/>
+              <rect x="10" y="45" width="280" height="105" rx="6" fill="#e8f5e9"/>
+              <rect x="20" y="55" width="80" height="22" rx="6" fill="#2E7D32"/>
+              <text x="60" y="69" text-anchor="middle" font-family="sans-serif" font-size="6" fill="white">1. Select</text>
+              <rect x="108" y="55" width="80" height="22" rx="6" fill="#e0e0e0"/>
+              <text x="148" y="69" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#999">2. Details</text>
+              <rect x="196" y="55" width="80" height="22" rx="6" fill="#e0e0e0"/>
+              <text x="236" y="69" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#999">3. Confirm</text>
+              <rect x="20" y="88" width="260" height="20" rx="4" fill="white" stroke="#2E7D32" stroke-width="1"/>
+              <rect x="20" y="118" width="260" height="20" rx="4" fill="#2E7D32"/>
+              <text x="150" y="132" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">Simulate Booking</text>
+            </svg>
+          </div>
+          <h4>Booking Flow: After</h4>
+          <p style="font-size:0.85rem;">Simplified to 3 clear steps with visible progress indicator. Consolidated fields per step. Prominent CTA button with loading feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nielsen's Heuristics Applied -->
+  <section class="section section-alt" aria-label="Heuristic evaluation">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Heuristics</span>
+        <h2>Nielsen's 10 Heuristics Applied</h2>
+        <p>How each heuristic was addressed in the final design.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card glass-card fade-in">
+          <h4>1. Visibility of System Status</h4>
+          <p>Scroll progress bar, active nav highlighting, button state changes, and loading indicators keep users informed of current state.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>2. Match with Real World</h4>
+          <p>Bilingual support (English/Swahili). Familiar tourism terminology. Icons and labels follow real-world conventions.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>3. User Control &amp; Freedom</h4>
+          <p>Sticky navbar, back-to-top button, language/theme toggles changeable anytime. "Back to Home" links on every page.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>4. Consistency &amp; Standards</h4>
+          <p>Same design language across all pages. Consistent button styles, card layouts, navigation structure, and interaction patterns.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>5. Error Prevention</h4>
+          <p>Form validation prevents submission of invalid data. Clear labels, placeholders, and input constraints guide correct entry.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>6. Recognition Rather Than Recall</h4>
+          <p>All navigation options visible at all times via sticky navbar. Language and theme state shown on toggle buttons.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>7. Flexibility &amp; Efficiency</h4>
+          <p>Theme and language preferences persist via localStorage. Tab-key navigable. Quick links in footer for power users.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>8. Aesthetic &amp; Minimal Design</h4>
+          <p>Clean glassmorphism design with generous whitespace. Only essential information displayed. Green accent for visual hierarchy.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>9. Help Users Recognize &amp; Recover</h4>
+          <p>Clear error messages on form validation. Fields highlight on error. Smooth scroll to error fields for easy correction.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <h4>10. Help &amp; Documentation</h4>
+          <p>Clear page headers describe each section's purpose. Intuitive navigation labels. Consistent terminology across all pages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>TanzaTrip</h4><p data-i18n="footer.desc">A Human-Computer Interaction case study project exploring usability principles in tourism platform design for Tanzania. Developed by Group 4.</p></div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="requirements.html" data-i18n="nav.requirements">Requirements</a>
+          <a href="design-process.html" data-i18n="nav.design">Design Process</a>
+          <a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a>
+          <a href="final-design.html" data-i18n="nav.designFinal">Final Design</a>
+          <a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.members">Group 4</h4>
+          <a href="about.html">Angelakate J Steven</a>
+          <a href="about.html">Tumain M Maluli</a>
+          <a href="about.html">Marcela M Mwita</a>
+          <a href="about.html">Daniel L Mollel</a>
+          <a href="about.html">Maxmillian W Leonard</a>
+          <a href="about.html">Gracious P Kweka</a>
+          <a href="about.html">Christopher S Muhizi</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 TanzaTrip. <span data-i18n="footer.rights">All rights reserved. Academic HCI Project.</span></p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="../js/script.js"></script>
+</body>
+</html>

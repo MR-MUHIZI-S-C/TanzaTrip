@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Requirements — TanzaTrip</title>
+  <meta name="description" content="Functional, non-functional, and HCI usability requirements for TanzaTrip.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="requirements">
+
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="../index.html" class="nav-logo">
+        <span class="logo-icon">T</span>
+        <span>TanzaTrip</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="requirements.html" data-i18n="nav.requirements">Requirements</a></li>
+        <li><a href="design-process.html" data-i18n="nav.design">Design</a></li>
+        <li><a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a></li>
+        <li><a href="final-design.html" data-i18n="nav.designFinal">Final Design</a></li>
+        <li><a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="toggle-btn theme-toggle" id="darkToggle" type="button" aria-label="Switch to dark mode">
+          <span class="toggle-icon">&#9790;</span>
+        </button>
+        <button class="toggle-btn lang-btn" id="langToggle" type="button" aria-label="Switch to Swahili">SW</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container fade-in">
+      <span class="section-label" data-i18n="nav.requirements">Requirements</span>
+      <h1>System Requirements</h1>
+      <p>Functional, non-functional, and detailed usability requirements based on HCI principles.</p>
+    </div>
+  </header>
+
+  <!-- Functional Requirements -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-3.jpg')" aria-label="Functional requirements">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Functional</span>
+        <h2>Functional Requirements</h2>
+        <p>Core features the platform must provide to support user tasks and goals.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">FR-01</span>
+          <h4>Destination Browsing</h4>
+          <p>Users can browse a visual list of tourist destinations in Tanzania with images, descriptions, prices, and key highlights.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">FR-02</span>
+          <h4>Destination Comparison</h4>
+          <p>Users can compare multiple destinations side-by-side across attributes like price, duration, activities, and accessibility.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">FR-03</span>
+          <h4>Booking Simulation</h4>
+          <p>Users can simulate a complete booking flow: select destination, choose dates, enter guest details, and receive confirmation feedback.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">FR-04</span>
+          <h4>Bilingual Interface</h4>
+          <p>Users can switch between English and Swahili at any point. All interface text updates dynamically without page reload.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">FR-05</span>
+          <h4>Dark Mode Toggle</h4>
+          <p>Users can toggle between light and dark color themes. Preference persists across sessions via localStorage.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">FR-06</span>
+          <h4>Navigation System</h4>
+          <p>Sticky glassmorphism navbar with active page highlighting, smooth scrolling, and responsive hamburger menu on mobile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Non-Functional Requirements -->
+  <section class="section section-bg" style="background-image: url('../assets/images/gallery-1.jpg')" aria-label="Non-functional requirements">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Non-Functional</span>
+        <h2>Non-Functional Requirements</h2>
+        <p>Quality attributes that define how the system performs and behaves.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">NFR-01</span>
+          <h4>Performance</h4>
+          <p>Pages must load within 2 seconds on standard broadband. Animations run at 60fps. No unnecessary resource blocking.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">NFR-02</span>
+          <h4>Responsiveness</h4>
+          <p>Fully functional across all devices from 320px mobile to 1920px desktop. Mobile-first CSS architecture.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">NFR-03</span>
+          <h4>Accessibility</h4>
+          <p>WCAG 2.1 AA compliant: proper heading hierarchy, ARIA labels, keyboard navigation, focus indicators, and reduced-motion support.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">NFR-04</span>
+          <h4>Cross-Browser Support</h4>
+          <p>Consistent experience on latest Chrome, Firefox, Safari, and Edge browsers. Graceful degradation for older browsers.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">NFR-05</span>
+          <h4>Security</h4>
+          <p>No sensitive data stored. Client-side validation only. All external resources loaded over HTTPS. No cookies required.</p>
+        </div>
+        <div class="card glass-card req-card fade-in">
+          <span class="req-number">NFR-06</span>
+          <h4>Maintainability</h4>
+          <p>Clean, well-commented code with separated concerns (HTML structure, CSS presentation, JS behavior). Reusable component classes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usability Requirements (HCI Core) -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-4.jpg')" aria-label="Usability requirements">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">HCI Core</span>
+        <h2>Usability Requirements</h2>
+        <p>Seven core HCI principles applied throughout the design process to ensure a usable and satisfying experience.</p>
+      </div>
+
+      <div class="usability-grid">
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#127891;</div>
+          <h4>1. Learnability</h4>
+          <p>The system must be easy to learn for first-time users. Clear labels, familiar icons, and intuitive navigation allow new users to complete key tasks within their first session. Placeholder hints guide data entry.</p>
+        </div>
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#9889;</div>
+          <h4>2. Efficiency</h4>
+          <p>Experienced users should complete tasks quickly with minimal steps. Sticky navbar provides instant access to all sections. Language and theme preferences persist via localStorage for zero reconfiguration.</p>
+        </div>
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#128161;</div>
+          <h4>3. Memorability</h4>
+          <p>Returning users easily recall how to use the interface. Consistent layout across all pages, predictable navigation patterns, and standard UI conventions reduce cognitive load and relearning time.</p>
+        </div>
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#128274;</div>
+          <h4>4. Error Prevention</h4>
+          <p>The design prevents errors before they happen. Form fields include real-time validation with clear messages. Buttons have distinct visual states. Confirmation feedback is provided for all actions.</p>
+        </div>
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#128525;</div>
+          <h4>5. Satisfaction</h4>
+          <p>The interface must be pleasant to use. Smooth micro-interactions, cohesive green-white aesthetic, glassmorphism effects, dark mode option, and responsive feedback contribute to overall satisfaction.</p>
+        </div>
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#128260;</div>
+          <h4>6. Consistency</h4>
+          <p>Visual and functional consistency across all pages. Same navigation structure, button styles, color scheme, and interaction patterns throughout. Design follows platform conventions.</p>
+        </div>
+        <div class="usability-card glass-card fade-in">
+          <div class="uc-icon">&#128227;</div>
+          <h4>7. Feedback</h4>
+          <p>Every user action receives clear feedback. Buttons change on hover/click with scale and color transitions. Forms show real-time inline validation. Scroll progress bar indicates page position.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target Users -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-8.jpg')" aria-label="User groups">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Users</span>
+        <h2>Target User Groups</h2>
+        <p>Design considerations tailored to each primary user group.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card glass-card fade-in-left">
+          <div class="card-icon">&#127760;</div>
+          <h3>International Tourists</h3>
+          <ul style="list-style:disc;padding-left:var(--space-lg);color:var(--text-secondary);font-size:0.9rem;font-family:var(--font-secondary);">
+            <li style="margin-bottom:var(--space-sm);">Tech-savvy, primarily desktop users</li>
+            <li style="margin-bottom:var(--space-sm);">English language interface</li>
+            <li style="margin-bottom:var(--space-sm);">Expect fast performance and clear visual hierarchy</li>
+            <li style="margin-bottom:var(--space-sm);">Need quick access to destination details and comparisons</li>
+          </ul>
+        </div>
+        <div class="card glass-card fade-in-right">
+          <div class="card-icon">&#127987;</div>
+          <h3>Local Tanzanian Users</h3>
+          <ul style="list-style:disc;padding-left:var(--space-lg);color:var(--text-secondary);font-size:0.9rem;font-family:var(--font-secondary);">
+            <li style="margin-bottom:var(--space-sm);">Mixed digital literacy, primarily mobile users</li>
+            <li style="margin-bottom:var(--space-sm);">Swahili language support required</li>
+            <li style="margin-bottom:var(--space-sm);">Simple layouts with large touch targets (44px minimum)</li>
+            <li style="margin-bottom:var(--space-sm);">Clear feedback and error prevention are critical</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>TanzaTrip</h4><p data-i18n="footer.desc">A Human-Computer Interaction case study project exploring usability principles in tourism platform design for Tanzania. Developed by Group 4.</p></div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="requirements.html" data-i18n="nav.requirements">Requirements</a>
+          <a href="design-process.html" data-i18n="nav.design">Design Process</a>
+          <a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a>
+          <a href="final-design.html" data-i18n="nav.designFinal">Final Design</a>
+          <a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.members">Group 4</h4>
+          <a href="about.html">Angelakate J Steven</a>
+          <a href="about.html">Tumain M Maluli</a>
+          <a href="about.html">Marcela M Mwita</a>
+          <a href="about.html">Daniel L Mollel</a>
+          <a href="about.html">Maxmillian W Leonard</a>
+          <a href="about.html">Gracious P Kweka</a>
+          <a href="about.html">Christopher S Muhizi</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 TanzaTrip. <span data-i18n="footer.rights">All rights reserved. Academic HCI Project.</span></p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TanzaTrip — HCI Case Study 2026</title>
+  <meta name="description" content="TanzaTrip: A Human-Computer Interaction case study for a Tanzanian tourism platform. Group 4 project.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- Sticky Navigation (Glassmorphism) -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">T</span>
+        <span>TanzaTrip</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="pages/about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="pages/requirements.html" data-i18n="nav.requirements">Requirements</a></li>
+        <li><a href="pages/design-process.html" data-i18n="nav.design">Design</a></li>
+        <li><a href="pages/evaluation.html" data-i18n="nav.evaluation">Evaluation</a></li>
+        <li><a href="pages/final-design.html" data-i18n="nav.designFinal">Final Design</a></li>
+        <li><a href="pages/conclusion.html" data-i18n="nav.conclusion">Conclusion</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="toggle-btn theme-toggle" id="darkToggle" type="button" aria-label="Switch to dark mode">
+          <span class="toggle-icon">&#9790;</span>
+        </button>
+        <button class="toggle-btn lang-btn" id="langToggle" type="button" aria-label="Switch to Swahili">SW</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Tourism-themed background) -->
+  <section class="hero" aria-label="Hero banner">
+    <div class="hero-pattern"></div>
+    <div class="hero-content fade-in-up">
+      <span class="hero-badge" data-i18n="hero.badge">HCI Case Study 2026</span>
+      <h1>
+        <span data-i18n="hero.title">Tanza</span><span data-i18n="hero.titleSpan">Trip</span>
+      </h1>
+      <p class="subtitle" data-i18n="hero.subtitle">Explore, compare, and simulate booking tourist destinations across Tanzania — from the plains of Serengeti to the shores of Zanzibar.</p>
+      <div class="hero-buttons">
+        <a href="pages/about.html" class="btn btn-primary" data-i18n="hero.cta">Explore Project</a>
+        <a href="pages/final-design.html" class="btn btn-outline" data-i18n="hero.ctaAlt">View Design</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Overview -->
+  <section class="section has-bg bg-wildlife" id="overview" aria-label="Project overview">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Overview</span>
+        <h2>What is TanzaTrip?</h2>
+        <p>A Human-Computer Interaction case study focused on designing a usable, accessible tourism platform for Tanzania — developed by <strong>Group 4</strong>.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card glass-card fade-in">
+          <div class="card-icon">&#127758;</div>
+          <h3>Explore Destinations</h3>
+          <p>Browse Tanzania's top tourist attractions — from Serengeti National Park to the historic Stone Town of Zanzibar.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div class="card-icon">&#128269;</div>
+          <h3>Compare &amp; Decide</h3>
+          <p>Compare destinations side by side with clear information on pricing, activities, and accessibility.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div class="card-icon">&#128197;</div>
+          <h3>Simulate Booking</h3>
+          <p>Experience a simulated booking flow designed with HCI principles for maximum usability and clear feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HCI Approach Section -->
+  <section class="section section-tourism" aria-label="HCI approach">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">HCI Approach</span>
+        <h2>Designed for Real Users</h2>
+        <p>Every design decision is rooted in HCI principles and tailored to diverse user groups.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card glass-card fade-in-left">
+          <div class="card-icon">&#127760;</div>
+          <h3>International Tourists</h3>
+          <p>Tech-savvy users accessing via desktop. Designed for efficiency, clear visual hierarchy, and fast task completion with minimal clicks.</p>
+        </div>
+        <div class="card glass-card fade-in-right">
+          <div class="card-icon">&#127987;</div>
+          <h3>Local Tanzanian Users</h3>
+          <p>Mixed digital literacy, primarily mobile users. Swahili language support, simple layouts, large touch targets, and clear feedback throughout.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Stats -->
+  <section class="section has-bg bg-wildlife" aria-label="Project statistics">
+    <div class="container">
+      <div class="grid-4">
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div class="stat-number">7</div>
+          <p style="margin-bottom:0;">Design Pages</p>
+        </div>
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div class="stat-number">7</div>
+          <p style="margin-bottom:0;">HCI Principles</p>
+        </div>
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div class="stat-number">8</div>
+          <p style="margin-bottom:0;">Team Members</p>
+        </div>
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div class="stat-number">2</div>
+          <p style="margin-bottom:0;">Languages</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>TanzaTrip</h4>
+          <p data-i18n="footer.desc">A Human-Computer Interaction case study project exploring usability principles in tourism platform design for Tanzania. Developed by Group 4.</p>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="pages/about.html" data-i18n="nav.about">About</a>
+          <a href="pages/requirements.html" data-i18n="nav.requirements">Requirements</a>
+          <a href="pages/design-process.html" data-i18n="nav.design">Design Process</a>
+          <a href="pages/evaluation.html" data-i18n="nav.evaluation">Evaluation</a>
+          <a href="pages/final-design.html" data-i18n="nav.designFinal">Final Design</a>
+          <a href="pages/conclusion.html" data-i18n="nav.conclusion">Conclusion</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.members">Group 4</h4>
+          <a href="pages/about.html">Angelakate J Steven</a>
+          <a href="pages/about.html">Tumain M Maluli</a>
+          <a href="pages/about.html">Marcela M Mwita</a>
+          <a href="pages/about.html">Daniel L Mollel</a>
+          <a href="pages/about.html">Maxmillian W Leonard</a>
+          <a href="pages/about.html">Gracious P Kweka</a>
+          <a href="pages/about.html">Christopher S Muhizi</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TanzaTrip. <span data-i18n="footer.rights">All rights reserved. Academic HCI Project.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

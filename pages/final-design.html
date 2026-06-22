@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Design — TanzaTrip</title>
+  <meta name="description" content="Polished final UI design showcasing the TanzaTrip platform.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="final-design">
+
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="../index.html" class="nav-logo"><span class="logo-icon">T</span><span>TanzaTrip</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="requirements.html" data-i18n="nav.requirements">Requirements</a></li>
+        <li><a href="design-process.html" data-i18n="nav.design">Design</a></li>
+        <li><a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a></li>
+        <li><a href="final-design.html" data-i18n="nav.designFinal">Final Design</a></li>
+        <li><a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="toggle-btn theme-toggle" id="darkToggle" type="button" aria-label="Switch to dark mode"><span class="toggle-icon">&#9790;</span></button>
+        <button class="toggle-btn lang-btn" id="langToggle" type="button" aria-label="Switch to Swahili">SW</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container fade-in">
+      <span class="section-label" data-i18n="nav.designFinal">Final Design</span>
+      <h1>Polished UI Screens</h1>
+      <p>The final interface — designed with HCI principles, refined through evaluation, and optimized for two user groups.</p>
+    </div>
+  </header>
+
+  <!-- Screen 1: Homepage -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-2.jpg')" aria-label="Final homepage">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Screen 1</span>
+        <h2>Homepage</h2>
+        <p>The entry point — a bold hero section with clear value proposition and navigation to all key areas.</p>
+      </div>
+
+      <div class="card glass-card" style="overflow:hidden;padding:0;">
+        <!-- Mock navbar -->
+        <div style="padding:var(--space-md) var(--space-lg);background:var(--bg-glass);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+          <div style="display:flex;align-items:center;gap:var(--space-sm);">
+            <div style="width:32px;height:32px;background:linear-gradient(135deg,var(--accent),var(--accent-light));border-radius:6px;display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:0.85rem;">T</div>
+            <span style="font-weight:700;font-size:1rem;color:var(--text-primary);">TanzaTrip</span>
+          </div>
+          <div style="display:flex;gap:var(--space-md);font-size:0.8rem;color:var(--text-muted);">
+            <span style="color:var(--accent);font-weight:500;">Home</span>
+            <span>About</span>
+            <span>Design</span>
+          </div>
+        </div>
+        <!-- Mock hero -->
+        <div style="padding:var(--space-2xl) var(--space-xl);text-align:center;background:linear-gradient(135deg,#1a1a2e 0%,#2E7D32 100%);">
+          <span style="font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:3px;color:#4CAF50;">HCI Case Study 2026</span>
+          <h1 style="font-size:4rem;margin:var(--space-sm) 0;color:white;">TanzaTrip</h1>
+          <p style="max-width:500px;margin:0 auto var(--space-lg);color:rgba(255,255,255,0.7);font-size:1rem;">Explore, compare, and simulate booking tourist destinations across Tanzania.</p>
+          <div style="display:inline-flex;gap:var(--space-md);flex-wrap:wrap;justify-content:center;">
+            <span style="display:inline-block;padding:14px 32px;background:linear-gradient(135deg,#2E7D32,#1B5E20);color:white;border-radius:50px;font-weight:600;box-shadow:0 4px 20px rgba(46,125,50,0.4);">Explore Project</span>
+            <span style="display:inline-block;padding:14px 32px;border:2px solid rgba(255,255,255,0.3);color:white;border-radius:50px;font-weight:600;">View Design</span>
+          </div>
+        </div>
+        <!-- Mock feature cards -->
+        <div style="padding:var(--space-lg);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-md);">
+          <div style="padding:var(--space-md);background:var(--bg-card);backdrop-filter:blur(12px);border-radius:12px;border:1px solid var(--border-glass);text-align:center;">
+            <div style="font-size:1.5rem;margin-bottom:var(--space-sm);">&#127758;</div>
+            <h4 style="font-size:1rem;">Explore</h4>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0;">Browse destinations</p>
+          </div>
+          <div style="padding:var(--space-md);background:var(--bg-card);backdrop-filter:blur(12px);border-radius:12px;border:1px solid var(--border-glass);text-align:center;">
+            <div style="font-size:1.5rem;margin-bottom:var(--space-sm);">&#128269;</div>
+            <h4 style="font-size:1rem;">Compare</h4>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0;">Side-by-side view</p>
+          </div>
+          <div style="padding:var(--space-md);background:var(--bg-card);backdrop-filter:blur(12px);border-radius:12px;border:1px solid var(--border-glass);text-align:center;">
+            <div style="font-size:1.5rem;margin-bottom:var(--space-sm);">&#128197;</div>
+            <h4 style="font-size:1rem;">Book</h4>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0;">Simulate booking</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 2: Destinations -->
+  <section class="section section-alt" aria-label="Final destinations">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Screen 2</span>
+        <h2>Destinations Listing</h2>
+        <p>Card-based grid with clear visual hierarchy, color-coded categories, and easy scanning.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Serengeti -->
+        <div class="dest-card glass-card fade-in">
+          <div class="dest-image" style="background:linear-gradient(135deg,#1B5E20,#4CAF50);">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="25" r="12" fill="rgba(255,255,255,0.3)"/>
+              <polygon points="40,8 48,28 32,28" fill="rgba(255,255,255,0.5)"/>
+              <rect x="15" y="50" width="50" height="5" rx="2" fill="rgba(255,255,255,0.2)"/>
+            </svg>
+            <span class="dest-badge" style="background:rgba(76,175,80,0.9);color:white;">Popular</span>
+          </div>
+          <div class="dest-body">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-xs);">
+              <h4 style="margin-bottom:0;">Serengeti</h4>
+              <span style="font-size:0.8rem;color:var(--accent);font-weight:700;">$299+</span>
+            </div>
+            <p>Endless plains, incredible wildlife migrations. Experience the Great Migration and Africa's Big Five.</p>
+            <span class="btn btn-primary btn-sm" style="display:inline-flex;">View Details</span>
+          </div>
+        </div>
+        <!-- Zanzibar -->
+        <div class="dest-card glass-card fade-in">
+          <div class="dest-image" style="background:linear-gradient(135deg,#0d47a1,#42a5f5);">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="30" r="14" fill="rgba(255,255,255,0.2)"/>
+              <rect x="20" y="48" width="40" height="6" rx="3" fill="rgba(255,255,255,0.3)"/>
+              <rect x="28" y="56" width="24" height="4" rx="2" fill="rgba(255,255,255,0.2)"/>
+            </svg>
+            <span class="dest-badge" style="background:rgba(33,150,243,0.9);color:white;">Beach</span>
+          </div>
+          <div class="dest-body">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-xs);">
+              <h4 style="margin-bottom:0;">Zanzibar</h4>
+              <span style="font-size:0.8rem;color:var(--accent);font-weight:700;">$199+</span>
+            </div>
+            <p>Crystal-clear waters, historic Stone Town, spice tours, and pristine white sandy beaches.</p>
+            <span class="btn btn-primary btn-sm" style="display:inline-flex;">View Details</span>
+          </div>
+        </div>
+        <!-- Kilimanjaro -->
+        <div class="dest-card glass-card fade-in">
+          <div class="dest-image" style="background:linear-gradient(135deg,#e65100,#ff9800);">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="40,10 48,25 55,25 50,35 53,45 40,38 27,45 30,35 25,25 32,25" fill="rgba(255,255,255,0.3)"/>
+              <rect x="35" y="52" width="10" height="18" fill="rgba(255,255,255,0.2)"/>
+            </svg>
+            <span class="dest-badge" style="background:rgba(255,152,0,0.9);color:white;">Adventure</span>
+          </div>
+          <div class="dest-body">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-xs);">
+              <h4 style="margin-bottom:0;">Mt. Kilimanjaro</h4>
+              <span style="font-size:0.8rem;color:var(--accent);font-weight:700;">$1,499+</span>
+            </div>
+            <p>Africa's highest peak (5,895m). A trek of a lifetime through five distinct climate zones.</p>
+            <span class="btn btn-primary btn-sm" style="display:inline-flex;">View Details</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 3: Booking Simulation -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-6.jpg')" aria-label="Final booking screen">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Screen 3</span>
+        <h2>Booking Simulation</h2>
+        <p>A streamlined 3-step booking flow designed to minimize errors and provide clear progress feedback.</p>
+      </div>
+
+      <div class="card glass-card" style="max-width:600px;margin:0 auto;">
+        <!-- Step indicator -->
+        <div class="step-indicator" id="stepIndicator">
+          <div class="step active">
+            <div class="num">1</div>
+            <div class="label">Select</div>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <div class="label">Details</div>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <div class="label">Confirm</div>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="needs-validation" novalidate>
+          <!-- Step 1: Select -->
+          <div class="form-step active" data-step="1">
+            <div class="form-group">
+              <label for="destination">Choose Destination</label>
+              <select class="form-control" id="destination" required>
+                <option value="">Select a destination...</option>
+                <option>Serengeti National Park</option>
+                <option>Zanzibar Beach Resort</option>
+                <option>Mount Kilimanjaro Trek</option>
+                <option>Ngorongoro Crater</option>
+              </select>
+              <div class="error-message">Please select a destination.</div>
+            </div>
+            <div class="grid-2" style="gap:var(--space-md);">
+              <div class="form-group">
+                <label for="checkin">Check-in Date</label>
+                <input type="date" class="form-control" id="checkin" required>
+                <div class="error-message">Please select a date.</div>
+              </div>
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <input type="number" class="form-control" id="guests" min="1" max="10" placeholder="e.g. 2" required>
+                <div class="error-message">Please enter guest count.</div>
+              </div>
+            </div>
+            <div class="step-buttons">
+              <button type="button" class="btn btn-primary" onclick="nextStep(1)" style="flex:1;justify-content:center;">
+                Next &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Details -->
+          <div class="form-step" data-step="2">
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" class="form-control" id="fullname" placeholder="e.g. John Doe" required>
+              <div class="error-message">Please enter your name.</div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="e.g. john@example.com" required>
+              <div class="error-message">Please enter a valid email.</div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="e.g. +255 700 000 000">
+              <div class="error-message"></div>
+            </div>
+            <div class="form-group">
+              <label for="requests">Special Requests</label>
+              <textarea class="form-control" id="requests" rows="2" placeholder="Any dietary, accessibility, or room preferences..."></textarea>
+              <div class="error-message"></div>
+            </div>
+            <div class="step-buttons">
+              <button type="button" class="btn btn-outline" onclick="prevStep(2)" style="flex:1;justify-content:center;">&larr; Back</button>
+              <button type="button" class="btn btn-primary" onclick="nextStep(2)" style="flex:1;justify-content:center;">
+                Review &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3: Confirm -->
+          <div class="form-step" data-step="3">
+            <div style="text-align:center;padding:var(--space-lg) 0;">
+              <div style="font-size:3rem;margin-bottom:var(--space-md);">&#9989;</div>
+              <h3 style="margin-bottom:var(--space-sm);">Review Your Booking</h3>
+              <p style="color:var(--text-muted);margin-bottom:var(--space-lg);">Please confirm your details below before submitting.</p>
+            </div>
+            <div id="bookingSummary" style="background:var(--bg-card);padding:var(--space-md);border-radius:var(--radius-sm);margin-bottom:var(--space-lg);font-size:0.9rem;">
+              <div style="display:grid;gap:var(--space-sm);">
+                <p><strong>Destination:</strong> <span id="summaryDestination">—</span></p>
+                <p><strong>Check-in:</strong> <span id="summaryDate">—</span></p>
+                <p><strong>Guests:</strong> <span id="summaryGuests">—</span></p>
+                <p><strong>Name:</strong> <span id="summaryName">—</span></p>
+                <p><strong>Email:</strong> <span id="summaryEmail">—</span></p>
+                <p><strong>Phone:</strong> <span id="summaryPhone">—</span></p>
+                <p><strong>Requests:</strong> <span id="summaryRequests">—</span></p>
+              </div>
+            </div>
+            <div class="step-buttons">
+              <button type="button" class="btn btn-outline" onclick="prevStep(3)" style="flex:1;justify-content:center;">&larr; Edit</button>
+              <button type="submit" class="btn btn-primary" style="flex:1;justify-content:center;">
+                Confirm Booking
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div id="bookingSuccess" style="display:none;text-align:center;padding:var(--space-xl);">
+          <div style="font-size:4rem;margin-bottom:var(--space-md);">&#127881;</div>
+          <h3>Booking Confirmed!</h3>
+          <p style="color:var(--text-muted);margin-bottom:var(--space-md);">Your simulated booking has been received. A confirmation would be sent to your email.</p>
+          <button type="button" class="btn btn-primary" onclick="resetBooking()" style="justify-content:center;margin:0 auto;">Book Again</button>
+        </div>
+
+        <div class="highlight-box" style="margin-top:var(--space-lg);">
+          <h4>Why This Works</h4>
+          <p>Step indicator shows progress. Real-time validation prevents errors. Clear labels and sensible defaults reduce cognitive load. Button provides loading feedback on click.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 4: Language & Theme -->
+  <section class="section section-alt" aria-label="Language and theme features">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Screen 4</span>
+        <h2>Language &amp; Theme Controls</h2>
+        <p>Always-accessible controls for personalizing the experience.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card glass-card fade-in-left">
+          <h4>&#127760; Language Toggle (EN &#8596; SW)</h4>
+          <p>One-click switch between English and Swahili. All visible text updates dynamically without page reload. Preference saved in localStorage.</p>
+          <div style="margin-top:var(--space-md);display:flex;gap:var(--space-sm);">
+            <span class="tag">English</span>
+            <span class="tag" style="background:rgba(255,152,0,0.15);color:#ff9800;border-color:rgba(255,152,0,0.3);">Kiswahili</span>
+          </div>
+        </div>
+        <div class="card glass-card fade-in-right">
+          <h4>&#9790; Dark Mode Toggle</h4>
+          <p>Instant switching between light and dark themes using CSS custom properties. Smooth transitions. Preference persists across browser sessions.</p>
+          <div style="margin-top:var(--space-md);display:flex;gap:var(--space-sm);">
+            <span class="tag">Light Mode</span>
+            <span class="tag" style="background:rgba(33,33,33,0.15);color:#333;border-color:rgba(33,33,33,0.3);">Dark Mode</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UI Component Library -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-4.jpg')" aria-label="UI component library">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Library</span>
+        <h2>UI Component System</h2>
+        <p>Reusable glassmorphism components maintaining consistency across all pages.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div style="display:flex;gap:var(--space-sm);justify-content:center;flex-wrap:wrap;">
+            <span class="btn btn-primary btn-sm" style="display:inline-flex;">Primary</span>
+            <span style="display:inline-flex;padding:10px 20px;border:2px solid var(--accent);color:var(--accent);border-radius:50px;font-size:0.85rem;font-weight:600;">Outline</span>
+          </div>
+          <h4 style="margin-top:var(--space-md);">Buttons</h4>
+          <p style="margin-bottom:0;">Consistent button styles with hover, focus, active states, and loading feedback.</p>
+        </div>
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div style="display:flex;gap:var(--space-sm);justify-content:center;flex-wrap:wrap;">
+            <span class="tag">Tag</span>
+            <span class="stage-badge low">Low</span>
+            <span class="stage-badge medium">Med</span>
+            <span class="stage-badge high">High</span>
+          </div>
+          <h4 style="margin-top:var(--space-md);">Badges &amp; Tags</h4>
+          <p style="margin-bottom:0;">Color-coded badges for status, priority, and categorization with glassmorphism backgrounds.</p>
+        </div>
+        <div class="card glass-card fade-in" style="text-align:center;">
+          <div style="width:52px;height:52px;background:linear-gradient(135deg,var(--accent-bg),rgba(46,125,50,0.05));border-radius:12px;display:flex;align-items:center;justify-content:center;margin:0 auto;font-size:1.4rem;color:var(--accent);border:1px solid rgba(46,125,50,0.2);">&#128196;</div>
+          <h4 style="margin-top:var(--space-md);">Glass Cards</h4>
+          <p style="margin-bottom:0;">Semi-transparent cards with backdrop-filter blur, hover lift effect, and subtle border glow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>TanzaTrip</h4><p data-i18n="footer.desc">A Human-Computer Interaction case study project exploring usability principles in tourism platform design for Tanzania. Developed by Group 4.</p></div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="requirements.html" data-i18n="nav.requirements">Requirements</a>
+          <a href="design-process.html" data-i18n="nav.design">Design Process</a>
+          <a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a>
+          <a href="final-design.html" data-i18n="nav.designFinal">Final Design</a>
+          <a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.members">Group 4</h4>
+          <a href="about.html">Angelakate J Steven</a>
+          <a href="about.html">Tumain M Maluli</a>
+          <a href="about.html">Marcela M Mwita</a>
+          <a href="about.html">Daniel L Mollel</a>
+          <a href="about.html">Maxmillian W Leonard</a>
+          <a href="about.html">Gracious P Kweka</a>
+          <a href="about.html">Christopher S Muhizi</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 TanzaTrip. <span data-i18n="footer.rights">All rights reserved. Academic HCI Project.</span></p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="../js/script.js"></script>
+</body>
+</html>

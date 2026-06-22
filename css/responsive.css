@@ -1,0 +1,298 @@
+/* ============================================================
+   TanzaTrip v2 — Responsive Stylesheet
+   Mobile-first breakpoints
+   ============================================================ */
+
+/* ----- Large Tablets (992px - 1199px) ----- */
+@media (max-width: 1199px) {
+  .container { max-width: 960px; }
+  .grid-4 { grid-template-columns: repeat(3, 1fr); }
+  h1 { font-size: 2.8rem; }
+  .hero h1 { font-size: 4rem; }
+}
+
+/* ----- Tablets (768px - 991px) ----- */
+@media (max-width: 991px) {
+  .container { max-width: 720px; }
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.8rem; }
+  .hero h1 { font-size: 3.2rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: var(--space-lg); }
+  .comparison-grid { grid-template-columns: 1fr; }
+  .section { padding: var(--space-2xl) 0; }
+  .page-header { padding: calc(var(--nav-height) + var(--space-xl)) 0 var(--space-lg); }
+  .poster { padding: var(--space-xl); }
+  .poster .poster-img { height: 300px; }
+}
+
+/* ----- Mobile (576px - 767px) ----- */
+@media (max-width: 767px) {
+  .container { max-width: 540px; padding: 0 var(--space-md); }
+  .section { padding: var(--space-xl) 0; }
+
+  /* Navigation */
+  .nav-links {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: var(--nav-bg);
+    backdrop-filter: blur(20px);
+    flex-direction: column;
+    padding: var(--space-lg);
+    gap: var(--space-sm);
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-base);
+    align-items: stretch;
+    box-shadow: var(--shadow-lg);
+    max-height: calc(100vh - var(--nav-height));
+    overflow-y: auto;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-links a {
+    font-size: 0.95rem;
+    padding: var(--space-sm) 0;
+    display: block;
+  }
+
+  .hamburger { display: flex; }
+  .nav-controls { gap: 6px; }
+  .toggle-btn { padding: 6px 10px; font-size: 0.75rem; }
+  .theme-toggle { width: 38px; height: 38px; }
+
+  /* Typography */
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.4rem; }
+  h3 { font-size: 1.15rem; }
+
+  .hero { min-height: 90vh; }
+  .hero h1 { font-size: 2.5rem; }
+  .hero .subtitle { font-size: 0.95rem; }
+  .hero-content { padding: var(--space-lg); }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .btn { width: 100%; max-width: 280px; justify-content: center; }
+
+  /* Grids */
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; gap: var(--space-md); }
+
+  /* Page header */
+  .page-header { padding: calc(var(--nav-height) + var(--space-lg)) 0 var(--space-lg); }
+  .page-header h1 { font-size: 1.8rem; }
+
+  /* Cards */
+  .card, .usability-card { padding: var(--space-md); }
+
+  /* Steps */
+  .step-item { flex-direction: column; gap: var(--space-md); padding: var(--space-md); }
+  .step-number { width: 40px; height: 40px; font-size: 1rem; }
+
+  /* Timeline */
+  .timeline { padding-left: var(--space-lg); }
+
+  /* Poster */
+  .poster { padding: var(--space-lg); }
+  .poster .poster-img { height: 220px; }
+
+  /* Comparison */
+  .comparison-item .comp-img { height: 140px; }
+
+  /* Stage card image */
+  .stage-card .stage-img { height: 180px; }
+
+  /* Back to top */
+  .back-to-top { bottom: 20px; right: 20px; width: 42px; height: 42px; font-size: 1rem; }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-lg); }
+
+  /* Member card */
+  .member-card .member-img { width: 110px; height: 110px; }
+  .member-card { padding: var(--space-lg) var(--space-md); }
+
+  /* Table */
+  .eval-table { font-size: 0.8rem; }
+  .eval-table th, .eval-table td { padding: var(--space-sm); }
+
+  /* Section header */
+  .section-header { margin-bottom: var(--space-lg); }
+
+  /* Stat numbers */
+  .stat-number { font-size: 2.2rem; }
+
+  /* Text grid */
+  .text-grid { grid-template-columns: 1fr; }
+
+  /* Hero badge */
+  .hero-badge { font-size: 0.7rem; padding: 6px 14px; }
+
+  /* Usability grid */
+  .usability-grid { grid-template-columns: 1fr; }
+}
+
+/* ----- Small Mobile (< 576px) ----- */
+@media (max-width: 575px) {
+  .container { padding: 0 var(--space-md); }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.2rem; }
+  .hero h1 { font-size: 2rem; }
+  .hero .subtitle { font-size: 0.85rem; }
+  .btn { padding: 12px 24px; font-size: 0.85rem; }
+  .section-label { font-size: 0.65rem; }
+  .stat-number { font-size: 1.8rem; }
+  .stage-card .stage-img { height: 150px; }
+  .poster .poster-img { height: 180px; }
+}
+
+/* ----- Print ----- */
+@media print {
+  .navbar, .scroll-progress, .back-to-top, .toggle-btn, .hamburger, .hero-pattern { display: none !important; }
+  .hero { min-height: auto; padding: var(--space-xl) 0; }
+  .section { padding: var(--space-lg) 0; page-break-inside: avoid; }
+  .card, .step-item, .usability-card, .comparison-item { break-inside: avoid; box-shadow: none !important; transform: none !important; border: 1px solid #ddd !important; }
+  body { font-size: 12pt; line-height: 1.5; color: #000; background: #fff; }
+  a { color: #000 !important; text-decoration: underline; }
+  .page-header h1, .hero h1 { color: #000 !important; }
+  .hero { background: #f5f5f5 !important; }
+}
+
+/* ============================================================
+   Mobile Readability & HCI Contrast Overrides
+   Forces white text + opaque glass on photo-background sections
+   ============================================================ */
+
+@media (max-width: 767px) {
+  /* Increase glass opacity for all cards */
+  :root {
+    --bg-card: rgba(255, 255, 255, 0.95);
+    --bg-glass: rgba(255, 255, 255, 0.5);
+  }
+
+  /* Photo-background sections — white text via CSS variable override */
+  .section-bg .glass-card,
+  .section-bg .card,
+  .section-bg .usability-card,
+  .section-bg .comparison-item,
+  .section-bg .step-item,
+  .section-bg .eval-table td,
+  .team-bg .member-card,
+  .section-bg .highlight-box,
+  .section-bg .dest-card {
+    --text-primary: #fff;
+    --text-secondary: rgba(255, 255, 255, 0.9);
+    --text-muted: rgba(255, 255, 255, 0.75);
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Form labels & inputs on photo backgrounds */
+  .section-bg .form-group label,
+  .section-bg .label {
+    color: #fff;
+  }
+  .section-bg .form-control {
+    background: rgba(255, 255, 255, 0.92);
+    color: #1a1a2e;
+  }
+  .section-bg .form-control::placeholder {
+    color: #8a8a9a;
+  }
+
+  /* Booking success text on photo backgrounds */
+  .section-bg #bookingSuccess h3,
+  .section-bg #bookingSuccess p {
+    color: #fff;
+  }
+
+  /* Step indicator on photo backgrounds */
+  .section-bg .step-indicator .step .num,
+  .section-bg .step-indicator .step .label {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .section-bg .step-indicator .step.active .num,
+  .section-bg .step-indicator .step.active .label,
+  .section-bg .step-indicator .step.done .num,
+  .section-bg .step-indicator .step.done .label {
+    color: var(--accent-light);
+  }
+
+  /* Booking summary on photo backgrounds */
+  .section-bg #bookingSummary {
+    background: rgba(255, 255, 255, 0.15);
+  }
+  .section-bg #bookingSummary p,
+  .section-bg #bookingSummary strong {
+    color: #fff;
+  }
+
+  /* Tags on photo backgrounds */
+  .section-bg .tag {
+    color: var(--accent-light);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+
+  /* Evaluation table header size */
+  .eval-table th {
+    font-size: 0.65rem;
+  }
+
+  /* Preserve accent colors for icons, badges, role labels */
+  .section-bg .card-icon,
+  .section-bg .uc-icon,
+  .section-bg .req-number,
+  .section-bg .stage-badge,
+  .section-bg .comp-label,
+  .section-bg .dest-badge,
+  .team-bg .role,
+  .team-bg .reg-no {
+    color: var(--accent-light) !important;
+  }
+}
+
+/* Dark Mode Mobile Readability */
+@media (max-width: 767px) {
+  [data-theme="dark"] {
+    --bg-card: rgba(20, 20, 30, 0.95);
+    --bg-glass: rgba(255, 255, 255, 0.12);
+  }
+
+  [data-theme="dark"] .section-bg .glass-card,
+  [data-theme="dark"] .section-bg .card,
+  [data-theme="dark"] .section-bg .usability-card,
+  [data-theme="dark"] .section-bg .comparison-item,
+  [data-theme="dark"] .section-bg .step-item,
+  [data-theme="dark"] .section-bg .eval-table td,
+  [data-theme="dark"] .team-bg .member-card,
+  [data-theme="dark"] .section-tourism .card,
+  [data-theme="dark"] .section-tourism .glass-card,
+  [data-theme="dark"] .section-bg .highlight-box,
+  [data-theme="dark"] .section-bg .dest-card {
+    background: rgba(0, 0, 0, 0.55);
+  }
+
+  [data-theme="dark"] .section-bg .form-control {
+    background: rgba(30, 30, 40, 0.92);
+    color: #f0f0f5;
+  }
+  [data-theme="dark"] .section-bg .form-control::placeholder {
+    color: #707080;
+  }
+}
+
+/* ----- Reduced Motion (Accessibility) ----- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

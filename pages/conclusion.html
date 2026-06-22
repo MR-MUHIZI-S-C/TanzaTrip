@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conclusion — TanzaTrip</title>
+  <meta name="description" content="Project summary, lessons learned, and poster for TanzaTrip.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="conclusion">
+
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="../index.html" class="nav-logo"><span class="logo-icon">T</span><span>TanzaTrip</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="requirements.html" data-i18n="nav.requirements">Requirements</a></li>
+        <li><a href="design-process.html" data-i18n="nav.design">Design</a></li>
+        <li><a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a></li>
+        <li><a href="final-design.html" data-i18n="nav.designFinal">Final Design</a></li>
+        <li><a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="toggle-btn theme-toggle" id="darkToggle" type="button" aria-label="Switch to dark mode"><span class="toggle-icon">&#9790;</span></button>
+        <button class="toggle-btn lang-btn" id="langToggle" type="button" aria-label="Switch to Swahili">SW</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container fade-in">
+      <span class="section-label" data-i18n="nav.conclusion">Conclusion</span>
+      <h1>Summary &amp; Reflections</h1>
+      <p>A retrospective on the design process, lessons learned, and the final project poster.</p>
+    </div>
+  </header>
+
+  <!-- Summary -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-5.jpg')" aria-label="Project summary">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Summary</span>
+        <h2>What We Built</h2>
+        <p>TanzaTrip is a complete HCI case study demonstrating user-centered design for a Tanzanian tourism platform.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card glass-card fade-in">
+          <div class="card-icon">&#128200;</div>
+          <h3>Structured Process</h3>
+          <p>Followed a 5-step design process: user research, low-fidelity prototyping, medium-fidelity wireframes, usability evaluation, and high-fidelity implementation.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div class="card-icon">&#128170;</div>
+          <h3>HCI Principles Applied</h3>
+          <p>Applied Nielsen's 10 usability heuristics, considered two distinct user groups, and implemented bilingual support for English and Swahili.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div class="card-icon">&#128640;</div>
+          <h3>Modern Technical Delivery</h3>
+          <p>Responsive website built with glassmorphism CSS, Poppins/Inter typography, CSS variables for theming, and vanilla JavaScript — no frameworks required.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lessons Learned -->
+  <section class="section section-alt" aria-label="Lessons learned">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Reflections</span>
+        <h2>Lessons Learned</h2>
+        <p>Key takeaways from the HCI design process.</p>
+      </div>
+      <div class="steps">
+        <div class="step-item glass-card fade-in">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>User Research is Invaluable</h4>
+            <p>Early interviews with 10 potential users revealed critical needs we hadn't considered — particularly the importance of Swahili support and mobile-first design for local users.</p>
+          </div>
+        </div>
+        <div class="step-item glass-card fade-in">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Low-Fidelity Saves Time</h4>
+            <p>Paper sketches allowed us to explore 4 different layout concepts in one day. This was significantly faster than digital prototyping and encouraged more creative exploration.</p>
+          </div>
+        </div>
+        <div class="step-item glass-card fade-in">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Evaluation Finds Real Issues</h4>
+            <p>Heuristic evaluation identified 18 usability issues — many confirmed by user testing. Severity ratings helped prioritize fixes. The before/after comparison shows clear improvement.</p>
+          </div>
+        </div>
+        <div class="step-item glass-card fade-in">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>Dark Mode is More Than Aesthetics</h4>
+            <p>Users reported reduced eye strain during extended browsing. CSS variables made theming maintainable. The glowing accent effect in dark mode enhances visual appeal.</p>
+          </div>
+        </div>
+        <div class="step-item glass-card fade-in">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h4>Bilingual Design Requires Planning</h4>
+            <p>Swahili translations are often longer than English. Our card layouts used flexible containers to accommodate both languages without breaking the design.</p>
+          </div>
+        </div>
+        <div class="step-item glass-card fade-in">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h4>Accessibility Must Be Built-In</h4>
+            <p>Adding ARIA labels, keyboard navigation, proper heading hierarchy, and reduced-motion support from the start was far easier than retrofitting them later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HCI Goals -->
+  <section class="section section-bg" style="background-image: url('../assets/images/bg-6.jpg')" aria-label="HCI goals achieved">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Achievements</span>
+        <h2>HCI Goals Achieved</h2>
+        <p>How we met each core usability objective.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card glass-card fade-in">
+          <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-sm);">
+            <span style="font-size:1.5rem;color:var(--accent);">&#9989;</span>
+            <h4 style="margin-bottom:0;">Easy Navigation</h4>
+          </div>
+          <p>All core tasks completed in 3 clicks or fewer from the homepage. Sticky glassmorphism navbar provides constant access to all sections.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-sm);">
+            <span style="font-size:1.5rem;color:var(--accent);">&#9989;</span>
+            <h4 style="margin-bottom:0;">Clear Buttons &amp; Labels</h4>
+          </div>
+          <p>Action-oriented language ("Explore", "Book", "View Details"). Consistent labels in both English and Swahili. Large tap targets (44px+).</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-sm);">
+            <span style="font-size:1.5rem;color:var(--accent);">&#9989;</span>
+            <h4 style="margin-bottom:0;">Form Validation</h4>
+          </div>
+          <p>Real-time inline validation with clear error messages. Visual feedback (red border, error text) guides users toward correct input.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-sm);">
+            <span style="font-size:1.5rem;color:var(--accent);">&#9989;</span>
+            <h4 style="margin-bottom:0;">Visual Feedback</h4>
+          </div>
+          <p>Hover effects (lift + scale), click feedback (scale down), scroll progress bar, theme transitions, and button loading states provide constant system feedback.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-sm);">
+            <span style="font-size:1.5rem;color:var(--accent);">&#9989;</span>
+            <h4 style="margin-bottom:0;">Consistent Layout</h4>
+          </div>
+          <p>Identical navigation, footer, and component styles across all 7 pages. Consistent spacing, typography, color usage, and interaction patterns.</p>
+        </div>
+        <div class="card glass-card fade-in">
+          <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-sm);">
+            <span style="font-size:1.5rem;color:var(--accent);">&#9989;</span>
+            <h4 style="margin-bottom:0;">Responsive &amp; Accessible</h4>
+          </div>
+          <p>Fully responsive from 320px to 1920px. WCAG 2.1 AA with ARIA labels, keyboard navigation, focus indicators, and reduced-motion support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Poster -->
+  <section class="section section-alt" aria-label="Project poster">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Poster</span>
+        <h2>Project Poster</h2>
+        <p>Visual summary of the TanzaTrip HCI case study.</p>
+      </div>
+
+      <div class="poster glass-card fade-in">
+        <h2 style="font-size:2.2rem;color:var(--accent);margin-bottom:var(--space-sm);">TanzaTrip</h2>
+        <p style="font-size:1.1rem;color:var(--text-muted);max-width:600px;margin:0 auto var(--space-md);">An HCI Case Study on Designing a Tourism Platform for Tanzania</p>
+
+        <div class="poster-img">
+          <svg width="100%" height="100%" viewBox="0 0 700 380" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+            <rect width="700" height="380" fill="var(--bg-secondary)" rx="12"/>
+            <text x="350" y="50" text-anchor="middle" font-family="Poppins, sans-serif" font-size="32" fill="var(--accent)" font-weight="bold">TanzaTrip</text>
+            <text x="350" y="75" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="var(--text-muted)">HCI Case Study 2026 &mdash; Group 4</text>
+
+            <!-- Divider -->
+            <line x1="50" y1="95" x2="650" y2="95" stroke="var(--border)" stroke-width="1"/>
+
+            <!-- Three columns -->
+            <text x="140" y="125" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" fill="var(--text-primary)" font-weight="bold">User Research</text>
+            <text x="140" y="145" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--text-muted)">10 interviews, 2 user groups</text>
+            <text x="140" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--text-muted)">International &amp; Local users</text>
+
+            <text x="350" y="125" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" fill="var(--text-primary)" font-weight="bold">Design Process</text>
+            <text x="350" y="145" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--text-muted)">Low &rarr; Medium &rarr; High Fidelity</text>
+            <text x="350" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--text-muted)">Iterative prototyping + evaluation</text>
+
+            <text x="560" y="125" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" fill="var(--text-primary)" font-weight="bold">Key Features</text>
+            <text x="560" y="145" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--text-muted)">Dark mode, EN/SW toggle</text>
+            <text x="560" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--text-muted)">Glassmorphism, Responsive</text>
+
+            <line x1="50" y1="185" x2="650" y2="185" stroke="var(--border)" stroke-width="1"/>
+
+            <!-- Badges row -->
+            <rect x="60" y="200" width="120" height="34" rx="17" fill="rgba(46,125,50,0.15)"/>
+            <text x="120" y="222" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" fill="var(--accent)" font-weight="600">UX Research</text>
+
+            <rect x="200" y="200" width="120" height="34" rx="17" fill="rgba(46,125,50,0.15)"/>
+            <text x="260" y="222" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" fill="var(--accent)" font-weight="600">UI Design</text>
+
+            <rect x="340" y="200" width="120" height="34" rx="17" fill="rgba(46,125,50,0.15)"/>
+            <text x="400" y="222" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" fill="var(--accent)" font-weight="600">Usability</text>
+
+            <rect x="480" y="200" width="120" height="34" rx="17" fill="rgba(46,125,50,0.15)"/>
+            <text x="540" y="222" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" fill="var(--accent)" font-weight="600">Bilingual</text>
+
+            <!-- Team -->
+            <text x="350" y="270" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" fill="var(--text-primary)" font-weight="bold">Team (Group 4)</text>
+            <text x="350" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="var(--text-muted)">Angelakate &bull; Tumain &bull; Marcela &bull; Daniel &bull; Maxmillian &bull; Gracious &bull; Christopher</text>
+
+            <!-- Destinations -->
+            <text x="350" y="325" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" fill="var(--accent)" font-weight="600">Serengeti &bull; Zanzibar &bull; Kilimanjaro &bull; Ngorongoro</text>
+
+            <!-- Footer -->
+            <text x="350" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="var(--text-muted)">Explore &bull; Compare &bull; Simulate Booking</text>
+          </svg>
+        </div>
+
+        <p style="font-size:0.9rem;color:var(--text-muted);max-width:600px;margin:var(--space-md) auto 0;">A complete HCI case study demonstrating user-centered design, iterative prototyping, heuristic evaluation, and bilingual interface implementation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Thank You -->
+  <section class="section section-bg" style="background-image: url('../assets/images/Hero-bg.jpg')" aria-label="Final thank you">
+    <div class="container">
+      <div class="card glass-card" style="text-align:center;padding:var(--space-2xl);">
+        <h2 style="margin-bottom:var(--space-sm);">Thank You</h2>
+        <p style="max-width:500px;margin:0 auto var(--space-lg);">This project demonstrates how HCI principles can guide the design of inclusive, usable, and culturally appropriate digital experiences for tourism in Tanzania.</p>
+        <div style="display:flex;gap:var(--space-md);justify-content:center;flex-wrap:wrap;">
+          <a href="../index.html" class="btn btn-primary">Back to Home</a>
+          <a href="final-design.html" class="btn btn-outline" style="color:var(--accent);border-color:var(--accent);">View Final Design</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>TanzaTrip</h4><p data-i18n="footer.desc">A Human-Computer Interaction case study project exploring usability principles in tourism platform design for Tanzania. Developed by Group 4.</p></div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="requirements.html" data-i18n="nav.requirements">Requirements</a>
+          <a href="design-process.html" data-i18n="nav.design">Design Process</a>
+          <a href="evaluation.html" data-i18n="nav.evaluation">Evaluation</a>
+          <a href="final-design.html" data-i18n="nav.designFinal">Final Design</a>
+          <a href="conclusion.html" data-i18n="nav.conclusion">Conclusion</a>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.members">Group 4</h4>
+          <a href="about.html">Angelakate J Steven</a>
+          <a href="about.html">Tumain M Maluli</a>
+          <a href="about.html">Marcela M Mwita</a>
+          <a href="about.html">Daniel L Mollel</a>
+          <a href="about.html">Maxmillian W Leonard</a>
+          <a href="about.html">Gracious P Kweka</a>
+          <a href="about.html">Christopher S Muhizi</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 TanzaTrip. <span data-i18n="footer.rights">All rights reserved. Academic HCI Project.</span></p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+  <script src="../js/script.js"></script>
+</body>
+</html>
